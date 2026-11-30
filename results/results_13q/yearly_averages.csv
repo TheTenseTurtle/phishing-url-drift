@@ -1,0 +1,121 @@
+feature,statistic,year,phishing,benign
+url_len,mean,2020,64.798,94.343
+url_len,mean,2021,71.086,107.666
+url_len,mean,2024,45.827,95.453
+url_len,mean,2025,50.979,95.173
+url_len,mean,2026,50.125,95.589
+url_len,median,2020,46.0,75.0
+url_len,median,2021,50.0,76.25
+url_len,median,2024,37.0,74.0
+url_len,median,2025,41.25,72.0
+url_len,median,2026,41.667,71.667
+host_len,mean,2020,24.683,18.213
+host_len,mean,2021,23.862,17.78
+host_len,mean,2024,24.007,18.119
+host_len,mean,2025,25.456,17.654
+host_len,mean,2026,24.192,17.638
+host_len,median,2020,23.0,17.0
+host_len,median,2021,21.75,17.0
+host_len,median,2024,22.0,17.0
+host_len,median,2025,23.25,17.0
+host_len,median,2026,21.667,16.667
+path_len,mean,2020,18.76,39.601
+path_len,mean,2021,21.171,43.963
+path_len,mean,2024,11.282,41.98
+path_len,mean,2025,13.62,42.368
+path_len,mean,2026,13.492,43.262
+path_len,median,2020,10.0,30.0
+path_len,median,2021,14.0,30.5
+path_len,median,2024,1.0,32.0
+path_len,median,2025,5.25,31.75
+path_len,median,2026,5.0,33.333
+subdomain_depth,mean,2020,0.637,0.987
+subdomain_depth,mean,2021,0.847,0.945
+subdomain_depth,mean,2024,0.799,0.998
+subdomain_depth,mean,2025,0.959,0.968
+subdomain_depth,mean,2026,0.861,0.976
+subdomain_depth,median,2020,0.0,1.0
+subdomain_depth,median,2021,0.75,1.0
+subdomain_depth,median,2024,1.0,1.0
+subdomain_depth,median,2025,1.0,1.0
+subdomain_depth,median,2026,1.0,1.0
+path_depth,mean,2020,1.671,2.574
+path_depth,mean,2021,1.852,2.739
+path_depth,mean,2024,0.79,2.709
+path_depth,mean,2025,0.979,2.812
+path_depth,mean,2026,0.995,2.841
+path_depth,median,2020,1.0,2.0
+path_depth,median,2021,1.25,2.0
+path_depth,median,2024,0.0,2.0
+path_depth,median,2025,0.75,2.25
+path_depth,median,2026,0.667,2.667
+n_query_params,mean,2020,0.315,1.187
+n_query_params,mean,2021,0.429,1.273
+n_query_params,mean,2024,0.055,1.037
+n_query_params,mean,2025,0.101,0.985
+n_query_params,mean,2026,0.127,0.848
+n_query_params,median,2020,0.0,0.0
+n_query_params,median,2021,0.0,0.0
+n_query_params,median,2024,0.0,0.0
+n_query_params,median,2025,0.0,0.0
+n_query_params,median,2026,0.0,0.0
+digit_ratio,mean,2020,0.058,0.1
+digit_ratio,mean,2021,0.089,0.094
+digit_ratio,mean,2024,0.075,0.094
+digit_ratio,mean,2025,0.069,0.093
+digit_ratio,mean,2026,0.085,0.087
+digit_ratio,median,2020,0.0,0.085
+digit_ratio,median,2021,0.039,0.076
+digit_ratio,median,2024,0.02,0.077
+digit_ratio,median,2025,0.014,0.074
+digit_ratio,median,2026,0.037,0.07
+special_ratio,mean,2020,0.022,0.061
+special_ratio,mean,2021,0.021,0.061
+special_ratio,mean,2024,0.018,0.057
+special_ratio,mean,2025,0.027,0.057
+special_ratio,mean,2026,0.026,0.053
+special_ratio,median,2020,0.021,0.054
+special_ratio,median,2021,0.018,0.054
+special_ratio,median,2024,0.0,0.048
+special_ratio,median,2025,0.02,0.049
+special_ratio,median,2026,0.023,0.045
+host_entropy,mean,2020,3.637,3.363
+host_entropy,mean,2021,3.618,3.343
+host_entropy,mean,2024,3.655,3.337
+host_entropy,mean,2025,3.657,3.329
+host_entropy,mean,2026,3.626,3.32
+host_entropy,median,2020,3.664,3.374
+host_entropy,median,2021,3.637,3.365
+host_entropy,median,2024,3.7,3.379
+host_entropy,median,2025,3.706,3.351
+host_entropy,median,2026,3.68,3.357
+keyword_count,mean,2020,0.564,0.034
+keyword_count,mean,2021,0.342,0.043
+keyword_count,mean,2024,0.117,0.038
+keyword_count,mean,2025,0.166,0.058
+keyword_count,mean,2026,0.122,0.038
+keyword_count,median,2020,0.0,0.0
+keyword_count,median,2021,0.0,0.0
+keyword_count,median,2024,0.0,0.0
+keyword_count,median,2025,0.0,0.0
+keyword_count,median,2026,0.0,0.0
+is_ip_host,IP-address host (%),2020,1.123,0.0
+is_ip_host,IP-address host (%),2021,1.594,0.0
+is_ip_host,IP-address host (%),2024,0.0,0.0
+is_ip_host,IP-address host (%),2025,0.0,0.0
+is_ip_host,IP-address host (%),2026,0.0,0.0
+brand_position,no brand token (%),2020,88.566,96.036
+brand_position,no brand token (%),2021,84.78,96.356
+brand_position,no brand token (%),2024,82.636,94.964
+brand_position,no brand token (%),2025,87.191,95.462
+brand_position,no brand token (%),2026,86.654,96.511
+uses_https,HTTPS (%),2020,61.464,83.876
+uses_https,HTTPS (%),2021,59.186,87.595
+uses_https,HTTPS (%),2024,58.848,94.664
+uses_https,HTTPS (%),2025,65.649,93.909
+uses_https,HTTPS (%),2026,67.124,96.216
+tld_class,legacy gTLD (%),2020,67.814,67.091
+tld_class,legacy gTLD (%),2021,56.466,64.126
+tld_class,legacy gTLD (%),2024,36.03,56.565
+tld_class,legacy gTLD (%),2025,31.871,55.637
+tld_class,legacy gTLD (%),2026,30.902,56.453

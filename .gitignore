@@ -1,0 +1,7 @@
+# Raw URL data is not distributed with this repository.
+data/
+**/features.csv
+**/features_by_year.csv
+__pycache__/
+.venv/
+.DS_Store

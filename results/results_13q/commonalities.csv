@@ -1,0 +1,183 @@
+quarter,feature,kind,tier,phishing,benign,overlap
+2020Q4,url_len,numeric,low,46.0,75.0,0.639
+2020Q4,host_len,numeric,low,22.0,17.0,0.695
+2020Q4,path_len,numeric,low,10.0,30.0,0.56
+2020Q4,subdomain_depth,numeric,low,0.0,1.0,0.552
+2020Q4,path_depth,numeric,low,1.0,2.0,0.621
+2020Q4,n_query_params,numeric,low,0.0,0.0,0.816
+2020Q4,digit_ratio,numeric,low,0.0,0.087,0.631
+2020Q4,special_ratio,numeric,low,0.021,0.054,0.57
+2020Q4,host_entropy,numeric,low,3.664,3.379,0.675
+2020Q4,keyword_count,numeric,low,0.0,0.0,0.665
+2020Q4,is_ip_host,categorical,low,False (99%),False (100%),0.99
+2020Q4,brand_position,categorical,low,none (89%),none (96%),0.928
+2020Q4,uses_https,categorical,medium,True (62%),True (84%),0.78
+2020Q4,tld_class,categorical,medium,legacy_gtld (68%),legacy_gtld (67%),0.891
+2021Q1,url_len,numeric,low,62.0,73.0,0.801
+2021Q1,host_len,numeric,low,19.0,17.0,0.843
+2021Q1,path_len,numeric,low,23.0,28.0,0.807
+2021Q1,subdomain_depth,numeric,low,0.0,1.0,0.605
+2021Q1,path_depth,numeric,low,2.0,2.0,0.686
+2021Q1,n_query_params,numeric,low,0.0,0.0,0.917
+2021Q1,digit_ratio,numeric,low,0.038,0.077,0.731
+2021Q1,special_ratio,numeric,low,0.017,0.055,0.591
+2021Q1,host_entropy,numeric,low,3.509,3.379,0.792
+2021Q1,keyword_count,numeric,low,0.0,0.0,0.72
+2021Q1,is_ip_host,categorical,low,False (98%),False (100%),0.984
+2021Q1,brand_position,categorical,low,none (79%),none (97%),0.814
+2021Q1,uses_https,categorical,medium,False (50%),True (82%),0.675
+2021Q1,tld_class,categorical,medium,legacy_gtld (68%),legacy_gtld (64%),0.9
+2021Q2,url_len,numeric,low,45.0,75.0,0.611
+2021Q2,host_len,numeric,low,23.0,17.0,0.621
+2021Q2,path_len,numeric,low,9.0,30.0,0.545
+2021Q2,subdomain_depth,numeric,low,1.0,1.0,0.654
+2021Q2,path_depth,numeric,low,1.0,2.0,0.562
+2021Q2,n_query_params,numeric,low,0.0,0.0,0.806
+2021Q2,digit_ratio,numeric,low,0.037,0.078,0.79
+2021Q2,special_ratio,numeric,low,0.016,0.055,0.544
+2021Q2,host_entropy,numeric,low,3.696,3.379,0.63
+2021Q2,keyword_count,numeric,low,0.0,0.0,0.823
+2021Q2,is_ip_host,categorical,low,False (97%),False (100%),0.975
+2021Q2,brand_position,categorical,low,none (88%),none (96%),0.914
+2021Q2,uses_https,categorical,medium,True (65%),True (84%),0.808
+2021Q2,tld_class,categorical,medium,legacy_gtld (51%),legacy_gtld (62%),0.837
+2021Q3,url_len,numeric,low,47.0,74.0,0.671
+2021Q3,host_len,numeric,low,23.0,17.0,0.643
+2021Q3,path_len,numeric,low,10.0,31.0,0.592
+2021Q3,subdomain_depth,numeric,low,1.0,1.0,0.694
+2021Q3,path_depth,numeric,low,1.0,2.0,0.653
+2021Q3,n_query_params,numeric,low,0.0,0.0,0.891
+2021Q3,digit_ratio,numeric,low,0.051,0.072,0.823
+2021Q3,special_ratio,numeric,low,0.017,0.05,0.61
+2021Q3,host_entropy,numeric,low,3.703,3.35,0.642
+2021Q3,keyword_count,numeric,low,0.0,0.0,0.827
+2021Q3,is_ip_host,categorical,low,False (98%),False (100%),0.98
+2021Q3,brand_position,categorical,low,none (86%),none (96%),0.897
+2021Q3,uses_https,categorical,medium,True (61%),True (91%),0.699
+2021Q3,tld_class,categorical,medium,legacy_gtld (50%),legacy_gtld (67%),0.798
+2021Q4,url_len,numeric,low,47.0,80.0,0.608
+2021Q4,host_len,numeric,low,21.0,17.0,0.727
+2021Q4,path_len,numeric,low,13.0,32.0,0.567
+2021Q4,subdomain_depth,numeric,low,1.0,1.0,0.744
+2021Q4,path_depth,numeric,low,1.0,2.0,0.689
+2021Q4,n_query_params,numeric,low,0.0,0.0,0.853
+2021Q4,digit_ratio,numeric,low,0.034,0.078,0.81
+2021Q4,special_ratio,numeric,low,0.02,0.055,0.588
+2021Q4,host_entropy,numeric,low,3.625,3.345,0.685
+2021Q4,keyword_count,numeric,low,0.0,0.0,0.819
+2021Q4,is_ip_host,categorical,low,False (99%),False (100%),0.99
+2021Q4,brand_position,categorical,low,none (88%),none (96%),0.922
+2021Q4,uses_https,categorical,medium,True (60%),True (91%),0.692
+2021Q4,tld_class,categorical,medium,legacy_gtld (55%),legacy_gtld (64%),0.859
+2024Q4,url_len,numeric,low,37.0,74.0,0.444
+2024Q4,host_len,numeric,low,23.0,17.0,0.668
+2024Q4,path_len,numeric,low,1.0,31.0,0.364
+2024Q4,subdomain_depth,numeric,low,1.0,1.0,0.838
+2024Q4,path_depth,numeric,low,0.0,2.0,0.371
+2024Q4,n_query_params,numeric,low,0.0,0.0,0.75
+2024Q4,digit_ratio,numeric,low,0.021,0.075,0.766
+2024Q4,special_ratio,numeric,low,0.002,0.047,0.569
+2024Q4,host_entropy,numeric,low,3.701,3.384,0.624
+2024Q4,keyword_count,numeric,low,0.0,0.0,0.936
+2024Q4,is_ip_host,categorical,low,False (100%),False (100%),1.0
+2024Q4,brand_position,categorical,low,none (83%),none (96%),0.871
+2024Q4,uses_https,categorical,medium,True (58%),True (95%),0.638
+2024Q4,tld_class,categorical,medium,new_gtld (39%),legacy_gtld (57%),0.643
+2025Q1,url_len,numeric,low,40.0,73.0,0.473
+2025Q1,host_len,numeric,low,25.0,17.0,0.59
+2025Q1,path_len,numeric,low,1.0,31.0,0.399
+2025Q1,subdomain_depth,numeric,low,1.0,1.0,0.874
+2025Q1,path_depth,numeric,low,0.0,2.0,0.355
+2025Q1,n_query_params,numeric,low,0.0,0.0,0.722
+2025Q1,digit_ratio,numeric,low,0.0,0.079,0.683
+2025Q1,special_ratio,numeric,low,0.021,0.051,0.691
+2025Q1,host_entropy,numeric,low,3.746,3.328,0.601
+2025Q1,keyword_count,numeric,low,0.0,0.0,0.908
+2025Q1,is_ip_host,categorical,low,False (100%),False (100%),1.0
+2025Q1,brand_position,categorical,low,none (84%),none (95%),0.884
+2025Q1,uses_https,categorical,medium,True (60%),True (93%),0.67
+2025Q1,tld_class,categorical,medium,cctld (41%),legacy_gtld (51%),0.746
+2025Q2,url_len,numeric,low,43.0,74.0,0.578
+2025Q2,host_len,numeric,low,24.0,17.0,0.62
+2025Q2,path_len,numeric,low,5.0,32.0,0.488
+2025Q2,subdomain_depth,numeric,low,1.0,1.0,0.958
+2025Q2,path_depth,numeric,low,1.0,2.0,0.421
+2025Q2,n_query_params,numeric,low,0.0,0.0,0.789
+2025Q2,digit_ratio,numeric,low,0.022,0.069,0.788
+2025Q2,special_ratio,numeric,low,0.023,0.048,0.722
+2025Q2,host_entropy,numeric,low,3.722,3.382,0.584
+2025Q2,keyword_count,numeric,low,0.0,0.0,0.917
+2025Q2,is_ip_host,categorical,low,False (100%),False (100%),1.0
+2025Q2,brand_position,categorical,low,none (87%),none (96%),0.904
+2025Q2,uses_https,categorical,medium,True (68%),True (95%),0.728
+2025Q2,tld_class,categorical,medium,new_gtld (37%),legacy_gtld (60%),0.641
+2025Q3,url_len,numeric,low,41.0,72.0,0.491
+2025Q3,host_len,numeric,low,23.0,17.0,0.613
+2025Q3,path_len,numeric,low,4.0,33.0,0.449
+2025Q3,subdomain_depth,numeric,low,1.0,1.0,0.847
+2025Q3,path_depth,numeric,low,1.0,2.0,0.515
+2025Q3,n_query_params,numeric,low,0.0,0.0,0.744
+2025Q3,digit_ratio,numeric,low,0.0,0.074,0.731
+2025Q3,special_ratio,numeric,low,0.012,0.049,0.622
+2025Q3,host_entropy,numeric,low,3.682,3.328,0.6
+2025Q3,keyword_count,numeric,low,0.0,0.0,0.873
+2025Q3,is_ip_host,categorical,low,False (100%),False (100%),1.0
+2025Q3,brand_position,categorical,low,none (88%),none (94%),0.924
+2025Q3,uses_https,categorical,medium,True (68%),True (94%),0.741
+2025Q3,tld_class,categorical,medium,cctld (36%),legacy_gtld (59%),0.68
+2025Q4,url_len,numeric,low,41.0,70.0,0.516
+2025Q4,host_len,numeric,low,22.0,17.0,0.678
+2025Q4,path_len,numeric,low,9.0,33.0,0.459
+2025Q4,subdomain_depth,numeric,low,1.0,1.0,0.803
+2025Q4,path_depth,numeric,low,1.0,2.0,0.505
+2025Q4,n_query_params,numeric,low,0.0,0.0,0.81
+2025Q4,digit_ratio,numeric,low,0.032,0.073,0.78
+2025Q4,special_ratio,numeric,low,0.02,0.048,0.642
+2025Q4,host_entropy,numeric,low,3.69,3.374,0.644
+2025Q4,keyword_count,numeric,low,0.0,0.0,0.89
+2025Q4,is_ip_host,categorical,low,False (100%),False (100%),1.0
+2025Q4,brand_position,categorical,low,none (90%),none (96%),0.939
+2025Q4,uses_https,categorical,medium,True (69%),True (94%),0.752
+2025Q4,tld_class,categorical,medium,legacy_gtld (39%),legacy_gtld (53%),0.669
+2026Q1,url_len,numeric,low,42.0,72.0,0.507
+2026Q1,host_len,numeric,low,19.0,17.0,0.731
+2026Q1,path_len,numeric,low,9.0,36.0,0.478
+2026Q1,subdomain_depth,numeric,low,1.0,1.0,0.79
+2026Q1,path_depth,numeric,low,1.0,3.0,0.439
+2026Q1,n_query_params,numeric,low,0.0,0.0,0.873
+2026Q1,digit_ratio,numeric,low,0.043,0.067,0.774
+2026Q1,special_ratio,numeric,low,0.022,0.045,0.666
+2026Q1,host_entropy,numeric,low,3.614,3.374,0.698
+2026Q1,keyword_count,numeric,low,0.0,0.0,0.915
+2026Q1,is_ip_host,categorical,low,False (100%),False (100%),1.0
+2026Q1,brand_position,categorical,low,none (85%),none (96%),0.882
+2026Q1,uses_https,categorical,medium,True (72%),True (96%),0.752
+2026Q1,tld_class,categorical,medium,cctld (40%),legacy_gtld (60%),0.745
+2026Q2,url_len,numeric,low,41.0,74.0,0.523
+2026Q2,host_len,numeric,low,21.0,17.0,0.686
+2026Q2,path_len,numeric,low,5.0,33.0,0.454
+2026Q2,subdomain_depth,numeric,low,1.0,1.0,0.907
+2026Q2,path_depth,numeric,low,1.0,3.0,0.404
+2026Q2,n_query_params,numeric,low,0.0,0.0,0.822
+2026Q2,digit_ratio,numeric,low,0.027,0.067,0.809
+2026Q2,special_ratio,numeric,low,0.024,0.048,0.686
+2026Q2,host_entropy,numeric,low,3.684,3.35,0.649
+2026Q2,keyword_count,numeric,low,0.0,0.0,0.908
+2026Q2,is_ip_host,categorical,low,False (100%),False (100%),1.0
+2026Q2,brand_position,categorical,low,none (87%),none (97%),0.907
+2026Q2,uses_https,categorical,medium,True (67%),True (97%),0.699
+2026Q2,tld_class,categorical,medium,new_gtld (43%),legacy_gtld (53%),0.591
+2026Q3,url_len,numeric,low,43.0,69.0,0.549
+2026Q3,host_len,numeric,low,24.0,16.0,0.596
+2026Q3,path_len,numeric,low,1.0,32.0,0.462
+2026Q3,subdomain_depth,numeric,low,1.0,1.0,0.893
+2026Q3,path_depth,numeric,low,0.0,2.0,0.373
+2026Q3,n_query_params,numeric,low,0.0,0.0,0.855
+2026Q3,digit_ratio,numeric,low,0.043,0.077,0.831
+2026Q3,special_ratio,numeric,low,0.024,0.042,0.762
+2026Q3,host_entropy,numeric,low,3.722,3.328,0.588
+2026Q3,keyword_count,numeric,low,0.0,0.0,0.941
+2026Q3,is_ip_host,categorical,low,False (100%),False (100%),1.0
+2026Q3,brand_position,categorical,low,none (87%),none (96%),0.911
+2026Q3,uses_https,categorical,medium,True (63%),True (96%),0.673
+2026Q3,tld_class,categorical,medium,new_gtld (45%),legacy_gtld (58%),0.577

@@ -1,0 +1,157 @@
+feature,statistic,quarter,cls,value
+subdomain_depth,Subdomain levels (mean),2020Q4,phishing,0.637
+subdomain_depth,Subdomain levels (mean),2021Q1,phishing,0.599
+subdomain_depth,Subdomain levels (mean),2021Q2,phishing,0.968
+subdomain_depth,Subdomain levels (mean),2021Q3,phishing,1.019
+subdomain_depth,Subdomain levels (mean),2021Q4,phishing,0.803
+subdomain_depth,Subdomain levels (mean),2024Q4,phishing,0.799
+subdomain_depth,Subdomain levels (mean),2025Q1,phishing,0.824
+subdomain_depth,Subdomain levels (mean),2025Q2,phishing,0.86
+subdomain_depth,Subdomain levels (mean),2025Q3,phishing,1.315
+subdomain_depth,Subdomain levels (mean),2025Q4,phishing,0.839
+subdomain_depth,Subdomain levels (mean),2026Q1,phishing,0.765
+subdomain_depth,Subdomain levels (mean),2026Q2,phishing,0.88
+subdomain_depth,Subdomain levels (mean),2026Q3,phishing,0.937
+subdomain_depth,Subdomain levels (mean),2020Q4,benign,0.987
+subdomain_depth,Subdomain levels (mean),2021Q1,benign,0.926
+subdomain_depth,Subdomain levels (mean),2021Q2,benign,0.951
+subdomain_depth,Subdomain levels (mean),2021Q3,benign,0.953
+subdomain_depth,Subdomain levels (mean),2021Q4,benign,0.95
+subdomain_depth,Subdomain levels (mean),2024Q4,benign,0.998
+subdomain_depth,Subdomain levels (mean),2025Q1,benign,1.016
+subdomain_depth,Subdomain levels (mean),2025Q2,benign,0.937
+subdomain_depth,Subdomain levels (mean),2025Q3,benign,0.972
+subdomain_depth,Subdomain levels (mean),2025Q4,benign,0.946
+subdomain_depth,Subdomain levels (mean),2026Q1,benign,0.989
+subdomain_depth,Subdomain levels (mean),2026Q2,benign,0.969
+subdomain_depth,Subdomain levels (mean),2026Q3,benign,0.969
+keyword_count,Phishing keywords per URL (mean),2020Q4,phishing,0.564
+keyword_count,Phishing keywords per URL (mean),2021Q1,phishing,0.523
+keyword_count,Phishing keywords per URL (mean),2021Q2,phishing,0.255
+keyword_count,Phishing keywords per URL (mean),2021Q3,phishing,0.306
+keyword_count,Phishing keywords per URL (mean),2021Q4,phishing,0.285
+keyword_count,Phishing keywords per URL (mean),2024Q4,phishing,0.117
+keyword_count,Phishing keywords per URL (mean),2025Q1,phishing,0.154
+keyword_count,Phishing keywords per URL (mean),2025Q2,phishing,0.146
+keyword_count,Phishing keywords per URL (mean),2025Q3,phishing,0.182
+keyword_count,Phishing keywords per URL (mean),2025Q4,phishing,0.184
+keyword_count,Phishing keywords per URL (mean),2026Q1,phishing,0.134
+keyword_count,Phishing keywords per URL (mean),2026Q2,phishing,0.117
+keyword_count,Phishing keywords per URL (mean),2026Q3,phishing,0.115
+keyword_count,Phishing keywords per URL (mean),2020Q4,benign,0.034
+keyword_count,Phishing keywords per URL (mean),2021Q1,benign,0.039
+keyword_count,Phishing keywords per URL (mean),2021Q2,benign,0.052
+keyword_count,Phishing keywords per URL (mean),2021Q3,benign,0.042
+keyword_count,Phishing keywords per URL (mean),2021Q4,benign,0.038
+keyword_count,Phishing keywords per URL (mean),2024Q4,benign,0.038
+keyword_count,Phishing keywords per URL (mean),2025Q1,benign,0.038
+keyword_count,Phishing keywords per URL (mean),2025Q2,benign,0.067
+keyword_count,Phishing keywords per URL (mean),2025Q3,benign,0.038
+keyword_count,Phishing keywords per URL (mean),2025Q4,benign,0.087
+keyword_count,Phishing keywords per URL (mean),2026Q1,benign,0.038
+keyword_count,Phishing keywords per URL (mean),2026Q2,benign,0.038
+keyword_count,Phishing keywords per URL (mean),2026Q3,benign,0.037
+url_len,"URL length, characters (median)",2020Q4,phishing,46.0
+url_len,"URL length, characters (median)",2021Q1,phishing,61.0
+url_len,"URL length, characters (median)",2021Q2,phishing,45.0
+url_len,"URL length, characters (median)",2021Q3,phishing,47.0
+url_len,"URL length, characters (median)",2021Q4,phishing,47.0
+url_len,"URL length, characters (median)",2024Q4,phishing,37.0
+url_len,"URL length, characters (median)",2025Q1,phishing,40.0
+url_len,"URL length, characters (median)",2025Q2,phishing,42.0
+url_len,"URL length, characters (median)",2025Q3,phishing,41.0
+url_len,"URL length, characters (median)",2025Q4,phishing,42.0
+url_len,"URL length, characters (median)",2026Q1,phishing,41.0
+url_len,"URL length, characters (median)",2026Q2,phishing,41.0
+url_len,"URL length, characters (median)",2026Q3,phishing,43.0
+url_len,"URL length, characters (median)",2020Q4,benign,75.0
+url_len,"URL length, characters (median)",2021Q1,benign,73.0
+url_len,"URL length, characters (median)",2021Q2,benign,76.0
+url_len,"URL length, characters (median)",2021Q3,benign,75.0
+url_len,"URL length, characters (median)",2021Q4,benign,81.0
+url_len,"URL length, characters (median)",2024Q4,benign,74.0
+url_len,"URL length, characters (median)",2025Q1,benign,73.0
+url_len,"URL length, characters (median)",2025Q2,benign,73.0
+url_len,"URL length, characters (median)",2025Q3,benign,72.0
+url_len,"URL length, characters (median)",2025Q4,benign,70.0
+url_len,"URL length, characters (median)",2026Q1,benign,72.0
+url_len,"URL length, characters (median)",2026Q2,benign,75.0
+url_len,"URL length, characters (median)",2026Q3,benign,68.0
+path_depth,Path segments (mean),2020Q4,phishing,1.671
+path_depth,Path segments (mean),2021Q1,phishing,2.751
+path_depth,Path segments (mean),2021Q2,phishing,1.461
+path_depth,Path segments (mean),2021Q3,phishing,1.511
+path_depth,Path segments (mean),2021Q4,phishing,1.686
+path_depth,Path segments (mean),2024Q4,phishing,0.79
+path_depth,Path segments (mean),2025Q1,phishing,0.733
+path_depth,Path segments (mean),2025Q2,phishing,1.042
+path_depth,Path segments (mean),2025Q3,phishing,0.953
+path_depth,Path segments (mean),2025Q4,phishing,1.19
+path_depth,Path segments (mean),2026Q1,phishing,1.143
+path_depth,Path segments (mean),2026Q2,phishing,1.025
+path_depth,Path segments (mean),2026Q3,phishing,0.818
+path_depth,Path segments (mean),2020Q4,benign,2.574
+path_depth,Path segments (mean),2021Q1,benign,2.541
+path_depth,Path segments (mean),2021Q2,benign,2.97
+path_depth,Path segments (mean),2021Q3,benign,2.655
+path_depth,Path segments (mean),2021Q4,benign,2.79
+path_depth,Path segments (mean),2024Q4,benign,2.709
+path_depth,Path segments (mean),2025Q1,benign,2.814
+path_depth,Path segments (mean),2025Q2,benign,2.871
+path_depth,Path segments (mean),2025Q3,benign,2.826
+path_depth,Path segments (mean),2025Q4,benign,2.738
+path_depth,Path segments (mean),2026Q1,benign,2.824
+path_depth,Path segments (mean),2026Q2,benign,2.817
+path_depth,Path segments (mean),2026Q3,benign,2.881
+uses_https,HTTPS (% of URLs),2020Q4,phishing,61.464
+uses_https,HTTPS (% of URLs),2021Q1,phishing,48.748
+uses_https,HTTPS (% of URLs),2021Q2,phishing,65.94
+uses_https,HTTPS (% of URLs),2021Q3,phishing,61.609
+uses_https,HTTPS (% of URLs),2021Q4,phishing,60.445
+uses_https,HTTPS (% of URLs),2024Q4,phishing,58.848
+uses_https,HTTPS (% of URLs),2025Q1,phishing,59.048
+uses_https,HTTPS (% of URLs),2025Q2,phishing,67.61
+uses_https,HTTPS (% of URLs),2025Q3,phishing,67.229
+uses_https,HTTPS (% of URLs),2025Q4,phishing,68.708
+uses_https,HTTPS (% of URLs),2026Q1,phishing,71.095
+uses_https,HTTPS (% of URLs),2026Q2,phishing,66.859
+uses_https,HTTPS (% of URLs),2026Q3,phishing,63.418
+uses_https,HTTPS (% of URLs),2020Q4,benign,83.876
+uses_https,HTTPS (% of URLs),2021Q1,benign,82.872
+uses_https,HTTPS (% of URLs),2021Q2,benign,83.799
+uses_https,HTTPS (% of URLs),2021Q3,benign,92.07
+uses_https,HTTPS (% of URLs),2021Q4,benign,91.637
+uses_https,HTTPS (% of URLs),2024Q4,benign,94.664
+uses_https,HTTPS (% of URLs),2025Q1,benign,92.484
+uses_https,HTTPS (% of URLs),2025Q2,benign,95.007
+uses_https,HTTPS (% of URLs),2025Q3,benign,94.427
+uses_https,HTTPS (% of URLs),2025Q4,benign,93.72
+uses_https,HTTPS (% of URLs),2026Q1,benign,96.06
+uses_https,HTTPS (% of URLs),2026Q2,benign,96.76
+uses_https,HTTPS (% of URLs),2026Q3,benign,95.828
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2020Q4,phishing,67.814
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2021Q1,phishing,68.424
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2021Q2,phishing,51.898
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2021Q3,phishing,50.933
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2021Q4,phishing,54.609
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2024Q4,phishing,36.03
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2025Q1,phishing,32.533
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2025Q2,phishing,27.263
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2025Q3,phishing,27.746
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2025Q4,phishing,39.943
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2026Q1,phishing,35.0
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2026Q2,phishing,31.173
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2026Q3,phishing,26.532
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2020Q4,benign,67.091
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2021Q1,benign,64.333
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2021Q2,benign,61.614
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2021Q3,benign,66.667
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2021Q4,benign,63.889
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2024Q4,benign,56.565
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2025Q1,benign,51.668
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2025Q2,benign,59.852
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2025Q3,benign,59.289
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2025Q4,benign,51.741
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2026Q1,benign,58.531
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2026Q2,benign,52.753
+tld_class,"Legacy gTLD, e.g. .com (% of URLs)",2026Q3,benign,58.075
